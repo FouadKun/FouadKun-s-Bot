@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "FouadKun", // required by Discord API, not shown in the client
-        state: "Handleing",     // this is what people actually see
+        state: "Mamamia",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
