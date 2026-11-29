@@ -434,13 +434,13 @@ export const botConfig = {
   // GENERIC BOT MESSAGES
   // =========================
   messages: {
-    noPermission: "You do not have permission to use this command.",
-    cooldownActive: "Please wait {time} before using this command again.",
-    errorOccurred: "An error occurred while executing this command.",
+    noPermission: "متقدرش تعمل ده يا فحل للاسف",
+    cooldownActive: "استني شوية قبل ما تستخدم نفس الامر تاني.",
+    errorOccurred: "حصلت مشلكه اثناء تنفيذ الامر .",
     missingPermissions:
-      "I am missing required permissions to perform this action.",
-    commandDisabled: "This command has been disabled.",
-    maintenanceMode: "The bot is currently in maintenance mode.",
+      "ناقصني شويه صلاحيات عشان اعمل الكلام ده.",
+    commandDisabled: "الامر ده اتوقف للاسف.",
+    maintenanceMode: "معلش بس البوت في الصيانة حاليا.",
   },
 
   // =========================
